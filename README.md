@@ -40,19 +40,19 @@ https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt
 ## 当前统计
 
 <!--STATS-->
-更新于 **2027-01-01 03:56:21 北京时间**，共 **775** 个去重节点
+更新于 **2027-01-01 15:04:34 北京时间**，共 **851** 个去重节点
 
 | 上游源 | 节点数 |
 |---|---|
 | freeSub | 294 |
-| NoMoreWalls | 260 |
-| AutoMerge | 1 |
-| zhuhaiuk | 18 |
+| NoMoreWalls | 298 |
+| AutoMerge | 49 |
+| zhuhaiuk | 21 |
 | free18 | 4 |
-| ermaozi | 41 |
+| ermaozi | 27 |
 | clashfree | 1 |
-| Eternity | 152 |
-| Pawdroid | 4 |
+| Eternity | 155 |
+| Pawdroid | 2 |
 <!--/STATS-->
 
 ## 声明
